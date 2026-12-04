@@ -13,9 +13,10 @@ A lightweight, mobile-first TypeScript PWA shell simulating a hearing aid compan
 
 ## Getting started
 
+Run the app (installs dependencies if needed and starts the dev server):
+
 ```bash
-npm install
-npm run dev
+./deploy
 ```
 
 Build for production:
