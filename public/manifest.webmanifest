@@ -1,0 +1,18 @@
+{
+  "name": "Aurio Companion",
+  "short_name": "Aurio",
+  "description": "Lightweight hearing aid companion prototype (PWA)",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eae6e0",
+  "theme_color": "#7a2866",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
